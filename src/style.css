@@ -1,0 +1,14 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html, body {
+    touch-action: manipulation;
+    -webkit-text-size-adjust: 100%; /* 禁止 Safari 自动放大文字 */
+  }
+  /* 避免按钮和链接被双击放大 */
+  a, button, input, textarea, select {
+    touch-action: manipulation;
+  }
+}
